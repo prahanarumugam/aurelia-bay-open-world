@@ -1,0 +1,46 @@
+{
+  "id": "chunk_08_08",
+  "cx": 8,
+  "cz": 8,
+  "world_min": [
+    0.0,
+    0.0
+  ],
+  "world_max": [
+    1000.0,
+    1000.0
+  ],
+  "world_center": [
+    500.0,
+    500.0
+  ],
+  "biome": "skyscraper",
+  "min_height": 9.82,
+  "max_height": 10.0,
+  "neighbors": {
+    "west": "chunk_07_08",
+    "east": "chunk_09_08",
+    "north": "chunk_08_07",
+    "south": "chunk_08_09"
+  },
+  "roads": [
+    {
+      "type": "highway_ns",
+      "world_x": 0,
+      "width": 28.0
+    }
+  ],
+  "lod_config": {
+    "lod0_subdiv": 64,
+    "lod1_subdiv": 32,
+    "lod0_distance": 1600.0,
+    "lod1_distance": 3200.0
+  },
+  "asset_refs": {
+    "skyscraper": "res://assets/buildings/building_skyscraper.glb",
+    "commercial": null,
+    "apartment": null,
+    "tree": null,
+    "palm": null
+  }
+}

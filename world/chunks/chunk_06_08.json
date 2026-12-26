@@ -1,0 +1,40 @@
+{
+  "id": "chunk_06_08",
+  "cx": 6,
+  "cz": 8,
+  "world_min": [
+    -2000.0,
+    0.0
+  ],
+  "world_max": [
+    -1000.0,
+    1000.0
+  ],
+  "world_center": [
+    -1500.0,
+    500.0
+  ],
+  "biome": "downtown",
+  "min_height": 10.0,
+  "max_height": 14.77,
+  "neighbors": {
+    "west": "chunk_05_08",
+    "east": "chunk_07_08",
+    "north": "chunk_06_07",
+    "south": "chunk_06_09"
+  },
+  "roads": [],
+  "lod_config": {
+    "lod0_subdiv": 64,
+    "lod1_subdiv": 32,
+    "lod0_distance": 1600.0,
+    "lod1_distance": 3200.0
+  },
+  "asset_refs": {
+    "skyscraper": "res://assets/buildings/building_skyscraper.glb",
+    "commercial": "res://assets/buildings/building_commercial.glb",
+    "apartment": "res://assets/buildings/building_apartment.glb",
+    "tree": null,
+    "palm": "res://assets/environment/palm_tree.glb"
+  }
+}

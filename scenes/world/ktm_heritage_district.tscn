@@ -1,0 +1,65 @@
+[gd_scene load_steps=11 format=3]
+
+[ext_resource type="Script" path="res://scripts/world/ktm_heritage_district.gd" id="1_ktm"]
+[ext_resource type="PackedScene" path="res://scenes/player/player.tscn" id="2_player"]
+[ext_resource type="PackedScene" path="res://scenes/vehicles/luxury_gt.tscn" id="3_gt"]
+[ext_resource type="PackedScene" path="res://scenes/vehicles/suv.tscn" id="4_suv"]
+[ext_resource type="PackedScene" path="res://scenes/ui/hud.tscn" id="5_hud"]
+[ext_resource type="PackedScene" path="res://scenes/ui/pause_menu.tscn" id="6_pause"]
+[ext_resource type="Script" path="res://scripts/world/harbor_atmosphere.gd" id="7_atmo"]
+[ext_resource type="Script" path="res://scripts/world/weather_effects.gd" id="8_weather"]
+
+[sub_resource type="ProceduralSkyMaterial" id="ProceduralSky_ktm"]
+sky_top_color = Color(0.14, 0.44, 0.84, 1)
+sky_horizon_color = Color(0.76, 0.89, 0.98, 1)
+
+[sub_resource type="Sky" id="Sky_ktm"]
+sky_material = SubResource("ProceduralSky_ktm")
+
+[sub_resource type="Environment" id="Env_ktm"]
+background_mode = 2
+sky = SubResource("Sky_ktm")
+ambient_light_source = 3
+ambient_light_color = Color(0.70, 0.82, 0.95, 1)
+ambient_light_energy = 0.78
+tonemap_mode = 3
+tonemap_exposure = 1.02
+fog_enabled = true
+fog_light_color = Color(0.76, 0.87, 0.96, 1)
+fog_density = 0.00095
+
+[node name="KTMHeritageDistrict" type="Node3D"]
+script = ExtResource("1_ktm")
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="."]
+environment = SubResource("Env_ktm")
+
+[node name="Sun" type="DirectionalLight3D" parent="."]
+rotation = Vector3(-0.92, 2.25, 0)
+light_color = Color(1, 0.97, 0.90, 1)
+light_energy = 1.7
+shadow_enabled = true
+directional_shadow_max_distance = 130.0
+
+[node name="Moon" type="DirectionalLight3D" parent="."]
+light_energy = 0.0
+shadow_enabled = false
+
+[node name="Player" parent="." instance=ExtResource("2_player")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.0, -8)
+
+[node name="LuxuryGT" parent="." instance=ExtResource("3_gt")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4.5, 0.9, -2)
+
+[node name="CoastalSUV" parent="." instance=ExtResource("4_suv")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4.5, 0.9, -2)
+
+[node name="HUD" parent="." instance=ExtResource("5_hud")]
+
+[node name="PauseMenu" parent="." instance=ExtResource("6_pause")]
+
+[node name="HarborAtmosphere" type="Node3D" parent="."]
+script = ExtResource("7_atmo")
+
+[node name="WeatherEffects" type="Node3D" parent="."]
+script = ExtResource("8_weather")

@@ -1,0 +1,46 @@
+{
+  "id": "chunk_01_11",
+  "cx": 1,
+  "cz": 11,
+  "world_min": [
+    -7000.0,
+    3000.0
+  ],
+  "world_max": [
+    -6000.0,
+    4000.0
+  ],
+  "world_center": [
+    -6500.0,
+    3500.0
+  ],
+  "biome": "countryside",
+  "min_height": 19.26,
+  "max_height": 26.77,
+  "neighbors": {
+    "west": "chunk_00_11",
+    "east": "chunk_02_11",
+    "north": "chunk_01_10",
+    "south": "chunk_01_12"
+  },
+  "roads": [
+    {
+      "type": "highway_ew",
+      "world_z": 3400,
+      "width": 28.0
+    }
+  ],
+  "lod_config": {
+    "lod0_subdiv": 64,
+    "lod1_subdiv": 32,
+    "lod0_distance": 1600.0,
+    "lod1_distance": 3200.0
+  },
+  "asset_refs": {
+    "skyscraper": null,
+    "commercial": null,
+    "apartment": null,
+    "tree": "res://assets/environment/tree_city.glb",
+    "palm": null
+  }
+}

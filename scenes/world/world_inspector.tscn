@@ -1,0 +1,132 @@
+[gd_scene load_steps=9 format=3]
+
+[ext_resource type="Script" path="res://world/meridian/inspector.gd" id="1_cm"]
+[ext_resource type="Shader" path="res://shaders/terrain_so_cal.gdshader" id="2_shader"]
+[ext_resource type="Shader" path="res://shaders/ocean_socal.gdshader" id="3_ocean"]
+[ext_resource type="Script" path="res://scripts/world/world_inspector_camera.gd" id="4_cam"]
+[ext_resource type="Script" path="res://scripts/world/world_debug_hud.gd" id="5_hud"]
+
+[sub_resource type="ProceduralSkyMaterial" id="ProceduralSky_mafia2"]
+sky_top_color = Color(0.20, 0.28, 0.40, 1)
+sky_horizon_color = Color(0.74, 0.64, 0.52, 1)
+ground_bottom_color = Color(0.08, 0.10, 0.12, 1)
+ground_horizon_color = Color(0.46, 0.42, 0.38, 1)
+sun_angle_max = 26.0
+sun_curve = 0.09
+
+[sub_resource type="Sky" id="Sky_mafia2"]
+sky_material = SubResource("ProceduralSky_mafia2")
+
+[sub_resource type="Environment" id="Env_world"]
+background_mode = 2
+sky = SubResource("Sky_mafia2")
+ambient_light_source = 3
+ambient_light_color = Color(0.48, 0.54, 0.64, 1)
+ambient_light_sky_contribution = 0.48
+ambient_light_energy = 0.56
+tonemap_mode = 3
+tonemap_exposure = 0.90
+fog_enabled = true
+fog_light_color = Color(0.64, 0.58, 0.50, 1)
+fog_density = 0.00038
+fog_sky_affect = 0.42
+fog_aerial_perspective = 0.40
+adjustment_enabled = true
+adjustment_contrast = 1.18
+adjustment_saturation = 0.84
+adjustment_brightness = 0.96
+
+[sub_resource type="StyleBoxFlat" id="StyleBox_debug"]
+bg_color = Color(0.04, 0.07, 0.12, 0.86)
+border_width_left = 3
+border_width_top = 1
+border_width_right = 1
+border_width_bottom = 1
+border_color = Color(0.08, 0.88, 1, 0.92)
+corner_radius_top_left = 8
+corner_radius_top_right = 8
+corner_radius_bottom_right = 8
+corner_radius_bottom_left = 8
+content_margin_left = 16.0
+content_margin_top = 12.0
+content_margin_right = 16.0
+content_margin_bottom = 12.0
+
+[node name="WorldInspector" type="Node3D"]
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="."]
+environment = SubResource("Env_world")
+
+[node name="Sun" type="DirectionalLight3D" parent="."]
+transform = Transform3D(0.78, -0.40, 0.48, 0, 0.76, 0.65, -0.62, -0.50, 0.60, 0, 1200, 0)
+light_color = Color(1, 0.82, 0.60, 1)
+light_energy = 1.42
+shadow_enabled = true
+shadow_opacity = 0.86
+directional_shadow_mode = 1
+directional_shadow_max_distance = 720.0
+directional_shadow_blend_splits = false
+
+[node name="InspectorCamera" type="Camera3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 0.94, 0.34, 0, -0.34, 0.94, 0, 260, 480)
+current = true
+fov = 68.0
+far = 3600.0
+script = ExtResource("4_cam")
+
+[node name="ChunkManager" type="Node3D" parent="." node_paths=PackedStringArray("focus_target")]
+script = ExtResource("1_cm")
+focus_target = NodePath("../InspectorCamera")
+
+[node name="DebugHUD" type="CanvasLayer" parent="." node_paths=PackedStringArray("chunk_manager")]
+script = ExtResource("5_hud")
+chunk_manager = NodePath("../ChunkManager")
+
+[node name="Panel" type="PanelContainer" parent="DebugHUD"]
+offset_left = 20.0
+offset_top = 20.0
+offset_right = 470.0
+offset_bottom = 158.0
+theme_override_styles/panel = SubResource("StyleBox_debug")
+
+[node name="VBox" type="VBoxContainer" parent="DebugHUD/Panel"]
+layout_mode = 2
+theme_override_constants/separation = 5
+
+[node name="Title" type="Label" parent="DebugHUD/Panel/VBox"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.08, 0.88, 1, 1)
+theme_override_font_sizes/font_size = 14
+text = "AURELIA BAY  •  GRAPHICS UPGRADE 1.0 (256 KM²)"
+
+[node name="InfoLabel" type="Label" parent="DebugHUD/Panel/VBox"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.95, 0.97, 0.99, 1)
+theme_override_font_sizes/font_size = 13
+text = "CHUNK: (8, 8)  •  REGION: SKYSCRAPER"
+
+[node name="PerfLabel" type="Label" parent="DebugHUD/Panel/VBox"]
+layout_mode = 2
+theme_override_colors/font_color = Color(1, 0.82, 0.24, 1)
+theme_override_font_sizes/font_size = 13
+text = "FPS: 30  |  Frame: 33.3 ms  |  RAM: 0.0 MB"
+
+[node name="VerifyLabel" type="Label" parent="DebugHUD/Panel/VBox"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.28, 0.94, 0.56, 1)
+theme_override_font_sizes/font_size = 12
+text = "SEAMS: 256 / 256 JSONs OK"
+
+[node name="ControlsHint" type="Label" parent="DebugHUD"]
+anchors_preset = 2
+anchor_top = 1.0
+anchor_bottom = 1.0
+offset_left = 20.0
+offset_top = -54.0
+offset_right = 1100.0
+offset_bottom = -18.0
+grow_vertical = 0
+theme_override_colors/font_color = Color(0.92, 0.95, 0.98, 0.92)
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 0.85)
+theme_override_font_sizes/font_size = 13
+text = "WASD: Move • Space/Ctrl: Up/Down • Shift: Speed Boost • V: 3x3/5x5 Grid • 1-8: Teleport Regions • Tab: Mouse • Esc: Menu"

@@ -1,0 +1,144 @@
+[gd_scene load_steps=26 format=3]
+
+[ext_resource type="Script" path="res://world/meridian/bay.gd" id="1_world"]
+[ext_resource type="PackedScene" path="res://scenes/player/player.tscn" id="3_player"]
+[ext_resource type="PackedScene" path="res://scenes/ui/hud.tscn" id="4_hud"]
+[ext_resource type="PackedScene" path="res://scenes/ui/pause_menu.tscn" id="5_pause"]
+[ext_resource type="PackedScene" path="res://scenes/vehicles/luxury_gt.tscn" id="6_luxury"]
+[ext_resource type="PackedScene" path="res://scenes/vehicles/supercar_apex.tscn" id="7_apex"]
+[ext_resource type="PackedScene" path="res://scenes/vehicles/sport_coupe.tscn" id="8_coupe"]
+[ext_resource type="PackedScene" path="res://scenes/vehicles/suv.tscn" id="9_suv"]
+[ext_resource type="PackedScene" path="res://scenes/vehicles/pickup.tscn" id="10_pickup"]
+[ext_resource type="PackedScene" path="res://scenes/vehicles/vintage_van.tscn" id="11_van"]
+[ext_resource type="PackedScene" path="res://scenes/vehicles/police_cruiser.tscn" id="12_police"]
+[ext_resource type="PackedScene" path="res://scenes/vehicles/yellow_cab.tscn" id="13_taxi"]
+[ext_resource type="Script" path="res://scripts/systems/npc_spawner.gd" id="14_spawner"]
+[ext_resource type="PackedScene" path="res://scenes/npc/pedestrian.tscn" id="15_npc"]
+[ext_resource type="Script" path="res://scripts/systems/mission_manager.gd" id="16_missions"]
+[ext_resource type="Script" path="res://scripts/world/harbor_atmosphere.gd" id="17_atmosphere"]
+[ext_resource type="Script" path="res://scripts/world/weather_effects.gd" id="18_weather"]
+[ext_resource type="Script" path="res://scripts/ui/speed_blur.gd" id="19_blur"]
+[ext_resource type="Script" path="res://scripts/systems/cheat_manager.gd" id="22_cheats"]
+
+[ext_resource type="Script" path="res://scripts/traffic/boulevard_traffic.gd" id="traffic"]
+
+[sub_resource type="ProceduralSkyMaterial" id="ProceduralSky_ktm"]
+sky_top_color = Color(0.14, 0.44, 0.84, 1)
+sky_horizon_color = Color(0.76, 0.89, 0.98, 1)
+
+[sub_resource type="Sky" id="Sky_ktm"]
+sky_material = SubResource("ProceduralSky_ktm")
+
+[sub_resource type="Environment" id="Env_main"]
+background_mode = 2
+sky = SubResource("Sky_ktm")
+ambient_light_source = 3
+ambient_light_sky_contribution = 0.8
+ambient_light_color = Color(0.68, 0.82, 0.96, 1)
+ambient_light_energy = 0.72
+reflected_light_source = 2
+tonemap_mode = 3
+tonemap_exposure = 0.94
+tonemap_white = 5.5
+glow_enabled = true
+glow_normalized = true
+glow_intensity = 0.36
+glow_strength = 0.84
+glow_bloom = 0.05
+glow_blend_mode = 1
+glow_hdr_threshold = 1.15
+glow_hdr_scale = 2.0
+fog_enabled = true
+fog_light_color = Color(0.72, 0.84, 0.95, 1)
+fog_density = 0.00046
+fog_sky_affect = 0.28
+fog_aerial_perspective = 0.48
+adjustment_enabled = true
+adjustment_contrast = 1.07
+adjustment_saturation = 1.09
+adjustment_brightness = 1.0
+
+[node name="Main" type="Node3D"]
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="."]
+environment = SubResource("Env_main")
+
+[node name="Sun" type="DirectionalLight3D" parent="."]
+rotation = Vector3(-0.92, 2.25, 0)
+light_color = Color(1, 0.96, 0.89, 1)
+light_energy = 1.85
+shadow_enabled = true
+shadow_bias = 0.04
+shadow_opacity = 0.88
+shadow_normal_bias = 0.32
+shadow_blur = 1.15
+directional_shadow_mode = 2
+directional_shadow_split_1 = 0.08
+directional_shadow_split_2 = 0.22
+directional_shadow_split_3 = 0.50
+directional_shadow_max_distance = 135.0
+directional_shadow_blend_splits = true
+
+[node name="Moon" type="DirectionalLight3D" parent="."]
+light_color = Color(0.49, 0.65, 1, 1)
+light_energy = 0.0
+shadow_enabled = false
+
+[node name="Meridian" type="Node3D" parent="."]
+script = ExtResource("1_world")
+
+[node name="Player" parent="." instance=ExtResource("3_player")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3, 21.35, 39)
+
+[node name="SupercarApex" parent="." instance=ExtResource("7_apex")]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 3, 21.65, 35)
+
+[node name="LuxuryGT" parent="." instance=ExtResource("6_luxury")]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 8, 21.65, 21)
+
+[node name="SportCoupe" parent="." instance=ExtResource("8_coupe")]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 8, 21.65, 49)
+
+[node name="CoastalSUV" parent="." instance=ExtResource("9_suv")]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 8, 21.65, 64)
+
+[node name="CoastalPickup" parent="." instance=ExtResource("10_pickup")]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 8, 21.65, 79)
+
+[node name="VintageVan" parent="." instance=ExtResource("11_van")]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 8, 21.65, 94)
+
+[node name="PoliceCruiser" parent="." instance=ExtResource("12_police")]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 8, 21.65, 107)
+
+[node name="YellowCab1" parent="." instance=ExtResource("13_taxi")]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 8, 21.65, 28)
+
+[node name="NPCSpawner" type="Node3D" parent="."]
+script = ExtResource("14_spawner")
+pedestrian_scene = ExtResource("15_npc")
+
+[node name="MissionManager" type="Node3D" parent="."]
+script = ExtResource("16_missions")
+
+[node name="Traffic" type="Node3D" parent="."]
+script = ExtResource("traffic")
+
+[node name="HUD" parent="." instance=ExtResource("4_hud")]
+
+[node name="PauseMenu" parent="." instance=ExtResource("5_pause")]
+
+[node name="HarborAtmosphere" type="Node3D" parent="."]
+script = ExtResource("17_atmosphere")
+
+[node name="WeatherEffects" type="Node3D" parent="."]
+script = ExtResource("18_weather")
+
+[node name="SpeedBlurLayer" type="CanvasLayer" parent="."]
+layer = -1
+
+[node name="SpeedBlur" type="ColorRect" parent="SpeedBlurLayer"]
+script = ExtResource("19_blur")
+
+[node name="CheatManager" type="Node" parent="."]
+script = ExtResource("22_cheats")

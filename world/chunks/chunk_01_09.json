@@ -1,0 +1,40 @@
+{
+  "id": "chunk_01_09",
+  "cx": 1,
+  "cz": 9,
+  "world_min": [
+    -7000.0,
+    1000.0
+  ],
+  "world_max": [
+    -6000.0,
+    2000.0
+  ],
+  "world_center": [
+    -6500.0,
+    1500.0
+  ],
+  "biome": "airport",
+  "min_height": 12.0,
+  "max_height": 23.65,
+  "neighbors": {
+    "west": "chunk_00_09",
+    "east": "chunk_02_09",
+    "north": "chunk_01_08",
+    "south": "chunk_01_10"
+  },
+  "roads": [],
+  "lod_config": {
+    "lod0_subdiv": 64,
+    "lod1_subdiv": 32,
+    "lod0_distance": 1600.0,
+    "lod1_distance": 3200.0
+  },
+  "asset_refs": {
+    "skyscraper": null,
+    "commercial": "res://assets/buildings/building_commercial.glb",
+    "apartment": null,
+    "tree": null,
+    "palm": null
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "id": "chunk_03_15",
+  "cx": 3,
+  "cz": 15,
+  "world_min": [
+    -5000.0,
+    7000.0
+  ],
+  "world_max": [
+    -4000.0,
+    8000.0
+  ],
+  "world_center": [
+    -4500.0,
+    7500.0
+  ],
+  "biome": "ocean",
+  "min_height": -36.63,
+  "max_height": -33.92,
+  "neighbors": {
+    "west": "chunk_02_15",
+    "east": "chunk_04_15",
+    "north": "chunk_03_14",
+    "south": null
+  },
+  "roads": [],
+  "lod_config": {
+    "lod0_subdiv": 64,
+    "lod1_subdiv": 32,
+    "lod0_distance": 1600.0,
+    "lod1_distance": 3200.0
+  },
+  "asset_refs": {
+    "skyscraper": null,
+    "commercial": null,
+    "apartment": null,
+    "tree": null,
+    "palm": null
+  }
+}

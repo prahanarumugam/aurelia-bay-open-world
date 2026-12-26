@@ -1,0 +1,190 @@
+[gd_scene load_steps=28 format=3]
+
+[ext_resource type="Script" path="res://scripts/world/defy_city_loader.gd" id="1_city"]
+[ext_resource type="PackedScene" path="res://scenes/player/player.tscn" id="2_player"]
+[ext_resource type="PackedScene" path="res://scenes/ui/hud.tscn" id="3_hud"]
+[ext_resource type="PackedScene" path="res://scenes/ui/pause_menu.tscn" id="4_pause"]
+[ext_resource type="PackedScene" path="res://scenes/vehicles/supercar_apex.tscn" id="5_car"]
+[ext_resource type="PackedScene" path="res://scenes/vehicles/mclaren_f1.tscn" id="12_mclaren"]
+[ext_resource type="PackedScene" path="res://scenes/vehicles/porsche_911.tscn" id="14_porsche"]
+[ext_resource type="PackedScene" path="res://scenes/vehicles/yellow_cab.tscn" id="18_taxi"]
+[ext_resource type="PackedScene" path="res://assets/buildings/building_miami_deco.glb" id="19_deco"]
+[ext_resource type="PackedScene" path="res://assets/environment/palm_tree.glb" id="20_palm"]
+[ext_resource type="Script" path="res://scripts/systems/npc_spawner.gd" id="6_spawner"]
+[ext_resource type="PackedScene" path="res://scenes/npc/pedestrian.tscn" id="7_npc"]
+[ext_resource type="Script" path="res://scripts/systems/mission_manager.gd" id="8_missions"]
+[ext_resource type="Script" path="res://scripts/systems/sky_patrol.gd" id="13_patrol"]
+[ext_resource type="Script" path="res://scripts/systems/auto_fit_model.gd" id="15_autofit"]
+[ext_resource type="Script" path="res://scripts/npc/static_npc_life.gd" id="16_life"]
+[ext_resource type="Script" path="res://scripts/world/harbor_atmosphere.gd" id="17_atmosphere"]
+[ext_resource type="PackedScene" path="res://scenes/vehicles/luxury_gt.tscn" id="21_luxury"]
+[ext_resource type="PackedScene" path="res://scenes/vehicles/suv.tscn" id="22_suv"]
+[ext_resource type="PackedScene" path="res://scenes/vehicles/pickup.tscn" id="23_pickup"]
+[ext_resource type="PackedScene" path="res://scenes/vehicles/vintage_van.tscn" id="24_van"]
+[ext_resource type="PackedScene" path="res://scenes/vehicles/sport_coupe.tscn" id="25_coupe"]
+[ext_resource type="PackedScene" path="res://scenes/vehicles/police_cruiser.tscn" id="26_police"]
+[ext_resource type="Script" path="res://scripts/world/coastal_boulevard.gd" id="27_boulevard"]
+[ext_resource type="Script" path="res://scripts/world/coastal_pigeons.gd" id="28_pigeons"]
+[ext_resource type="Script" path="res://scripts/traffic/boulevard_traffic.gd" id="29_traffic"]
+[ext_resource type="Script" path="res://scripts/world/weather_effects.gd" id="30_weather"]
+[ext_resource type="Script" path="res://scripts/ui/speed_blur.gd" id="31_blur"]
+
+[sub_resource type="ProceduralSkyMaterial" id="ProceduralSky_golden"]
+sky_top_color = Color(0.20, 0.28, 0.40, 1)
+sky_horizon_color = Color(0.74, 0.63, 0.50, 1)
+ground_bottom_color = Color(0.08, 0.10, 0.12, 1)
+ground_horizon_color = Color(0.46, 0.42, 0.38, 1)
+sun_angle_max = 26.0
+sun_curve = 0.09
+
+[sub_resource type="Sky" id="Sky_golden"]
+sky_material = SubResource("ProceduralSky_golden")
+
+[sub_resource type="Environment" id="Env_main"]
+background_mode = 2
+sky = SubResource("Sky_golden")
+ambient_light_source = 3
+ambient_light_color = Color(0.76, 0.82, 0.90, 1)
+ambient_light_sky_contribution = 0.52
+ambient_light_energy = 0.78
+tonemap_mode = 3
+tonemap_exposure = 1.00
+fog_enabled = true
+fog_light_color = Color(0.78, 0.84, 0.90, 1)
+fog_density = 0.0012
+fog_sky_affect = 0.25
+fog_aerial_perspective = 0.25
+adjustment_enabled = true
+adjustment_contrast = 1.10
+adjustment_saturation = 1.08
+adjustment_brightness = 1.02
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape_boy"]
+radius = 0.34
+height = 1.8
+
+[node name="Main" type="Node3D"]
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="."]
+environment = SubResource("Env_main")
+
+[node name="Sun" type="DirectionalLight3D" parent="."]
+rotation = Vector3(-0.977384, 2.094395, 0)
+light_color = Color(1, 0.97, 0.91, 1)
+light_energy = 1.60
+shadow_enabled = true
+shadow_opacity = 0.88
+shadow_normal_bias = 0.52
+directional_shadow_mode = 2
+directional_shadow_split_1 = 0.12
+directional_shadow_split_2 = 0.27
+directional_shadow_split_3 = 0.52
+directional_shadow_max_distance = 115.0
+directional_shadow_blend_splits = true
+
+[node name="Moon" type="DirectionalLight3D" parent="."]
+light_color = Color(0.49, 0.65, 1, 1)
+light_energy = 0.0
+shadow_enabled = false
+
+[node name="DefyCity" type="Node3D" parent="."]
+script = ExtResource("1_city")
+
+[node name="Player" parent="." instance=ExtResource("2_player")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.5, -6)
+
+[node name="SupercarApex" parent="." instance=ExtResource("5_car")]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 5.2, 1.5, 4)
+
+[node name="McLarenMCL35M" parent="." instance=ExtResource("12_mclaren")]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, -5.2, 1.5, 4)
+
+[node name="PorscheSports" parent="." instance=ExtResource("14_porsche")]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 10.5, 1.5, 4)
+
+[node name="YellowCab1" parent="." instance=ExtResource("18_taxi")]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, -11.5, 1.2, -3.5)
+
+[node name="YellowCab2" parent="." instance=ExtResource("18_taxi")]
+transform = Transform3D(0, 0, -1, 0, 1, 0, 1, 0, 0, 16.5, 1.2, -9.5)
+
+[node name="LuxuryGT" parent="." instance=ExtResource("21_luxury")]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, -1.8, 1.25, -1.5)
+
+[node name="SportCoupe" parent="." instance=ExtResource("25_coupe")]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, 6.5, 1.25, -6.2)
+
+[node name="CoastalSUV" parent="." instance=ExtResource("22_suv")]
+transform = Transform3D(0, 0, -1, 0, 1, 0, 1, 0, 0, 15.0, 1.35, -3.2)
+
+[node name="CoastalPickup" parent="." instance=ExtResource("23_pickup")]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, -19.5, 1.35, -5.0)
+
+[node name="VintageVan" parent="." instance=ExtResource("24_van")]
+transform = Transform3D(0, 0, -1, 0, 1, 0, 1, 0, 0, 24.5, 1.35, -6.8)
+
+[node name="PoliceCruiser" parent="." instance=ExtResource("26_police")]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, -16.5, 1.30, 5.5)
+
+[node name="CoastalBoulevard" type="Node3D" parent="."]
+script = ExtResource("27_boulevard")
+
+[node name="CoastalPigeons" type="MultiMeshInstance3D" parent="."]
+script = ExtResource("28_pigeons")
+
+[node name="BoulevardTraffic" type="Node3D" parent="."]
+script = ExtResource("29_traffic")
+
+[node name="WeatherEffects" type="Node3D" parent="."]
+script = ExtResource("30_weather")
+
+[node name="SpeedBlurLayer" type="CanvasLayer" parent="."]
+layer = -1
+
+[node name="SpeedBlur" type="ColorRect" parent="SpeedBlurLayer"]
+script = ExtResource("31_blur")
+
+[node name="MiamiDecoPlaza" parent="." instance=ExtResource("19_deco")]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, -24.0, 0.0, -16.0)
+
+[node name="PalmBlvd1" parent="." instance=ExtResource("20_palm")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -8.5, 0.0, -10.5)
+
+[node name="PalmBlvd2" parent="." instance=ExtResource("20_palm")]
+transform = Transform3D(-0.6, 0, 0.8, 0, 1, 0, -0.8, 0, -0.6, 8.5, 0.0, -10.5)
+
+[node name="PalmBlvd3" parent="." instance=ExtResource("20_palm")]
+transform = Transform3D(0.85, 0, -0.52, 0, 1, 0, 0.52, 0, 0.85, -8.5, 0.0, 10.5)
+
+[node name="PalmBlvd4" parent="." instance=ExtResource("20_palm")]
+transform = Transform3D(-0.85, 0, -0.52, 0, 1, 0, 0.52, 0, -0.85, 8.5, 0.0, 10.5)
+
+[node name="Bell429Patrol" type="Node3D" parent="."]
+script = ExtResource("13_patrol")
+orbit_radius = 110.0
+orbit_speed = 0.22
+altitude = 58.0
+target_size = 15.0
+model_path = "res://assets/defy_assets/heli/bell_429_helicopter.glb"
+
+[node name="DreamlinerPatrol" type="Node3D" parent="."]
+script = ExtResource("13_patrol")
+orbit_radius = 230.0
+orbit_speed = 0.11
+altitude = 115.0
+target_size = 42.0
+model_path = "res://assets/imported_open_assets/vehicles/plane_787/scene.gltf"
+
+[node name="NPCSpawner" type="Node3D" parent="."]
+script = ExtResource("6_spawner")
+pedestrian_scene = ExtResource("7_npc")
+
+[node name="MissionManager" type="Node3D" parent="."]
+script = ExtResource("8_missions")
+
+[node name="HUD" parent="." instance=ExtResource("3_hud")]
+
+[node name="PauseMenu" parent="." instance=ExtResource("4_pause")]
+
+[node name="HarborAtmosphere" type="Node3D" parent="."]
+script = ExtResource("17_atmosphere")

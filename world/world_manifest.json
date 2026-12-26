@@ -1,0 +1,1552 @@
+{
+  "world_name": "Aurelia Bay 256 km2",
+  "world_size_m": 16000.0,
+  "chunk_size_m": 1000.0,
+  "grid_size": 16,
+  "total_chunks": 256,
+  "heightmap_res": 1025,
+  "subdiv_per_chunk": 64,
+  "sea_level_y": 0.0,
+  "min_height_m": -37.74,
+  "max_height_m": 665.3,
+  "borders_verified": 480,
+  "max_seam_error_m": 0.0,
+  "chunks": [
+    {
+      "id": "chunk_00_00",
+      "cx": 0,
+      "cz": 0,
+      "biome": "mountain"
+    },
+    {
+      "id": "chunk_01_00",
+      "cx": 1,
+      "cz": 0,
+      "biome": "mountain"
+    },
+    {
+      "id": "chunk_02_00",
+      "cx": 2,
+      "cz": 0,
+      "biome": "mountain"
+    },
+    {
+      "id": "chunk_03_00",
+      "cx": 3,
+      "cz": 0,
+      "biome": "mountain"
+    },
+    {
+      "id": "chunk_04_00",
+      "cx": 4,
+      "cz": 0,
+      "biome": "mountain"
+    },
+    {
+      "id": "chunk_05_00",
+      "cx": 5,
+      "cz": 0,
+      "biome": "mountain"
+    },
+    {
+      "id": "chunk_06_00",
+      "cx": 6,
+      "cz": 0,
+      "biome": "mountain"
+    },
+    {
+      "id": "chunk_07_00",
+      "cx": 7,
+      "cz": 0,
+      "biome": "mountain"
+    },
+    {
+      "id": "chunk_08_00",
+      "cx": 8,
+      "cz": 0,
+      "biome": "mountain"
+    },
+    {
+      "id": "chunk_09_00",
+      "cx": 9,
+      "cz": 0,
+      "biome": "mountain"
+    },
+    {
+      "id": "chunk_10_00",
+      "cx": 10,
+      "cz": 0,
+      "biome": "desert"
+    },
+    {
+      "id": "chunk_11_00",
+      "cx": 11,
+      "cz": 0,
+      "biome": "desert"
+    },
+    {
+      "id": "chunk_12_00",
+      "cx": 12,
+      "cz": 0,
+      "biome": "desert"
+    },
+    {
+      "id": "chunk_13_00",
+      "cx": 13,
+      "cz": 0,
+      "biome": "desert"
+    },
+    {
+      "id": "chunk_14_00",
+      "cx": 14,
+      "cz": 0,
+      "biome": "desert"
+    },
+    {
+      "id": "chunk_15_00",
+      "cx": 15,
+      "cz": 0,
+      "biome": "desert"
+    },
+    {
+      "id": "chunk_00_01",
+      "cx": 0,
+      "cz": 1,
+      "biome": "mountain"
+    },
+    {
+      "id": "chunk_01_01",
+      "cx": 1,
+      "cz": 1,
+      "biome": "mountain"
+    },
+    {
+      "id": "chunk_02_01",
+      "cx": 2,
+      "cz": 1,
+      "biome": "mountain"
+    },
+    {
+      "id": "chunk_03_01",
+      "cx": 3,
+      "cz": 1,
+      "biome": "mountain"
+    },
+    {
+      "id": "chunk_04_01",
+      "cx": 4,
+      "cz": 1,
+      "biome": "mountain"
+    },
+    {
+      "id": "chunk_05_01",
+      "cx": 5,
+      "cz": 1,
+      "biome": "mountain"
+    },
+    {
+      "id": "chunk_06_01",
+      "cx": 6,
+      "cz": 1,
+      "biome": "mountain"
+    },
+    {
+      "id": "chunk_07_01",
+      "cx": 7,
+      "cz": 1,
+      "biome": "mountain"
+    },
+    {
+      "id": "chunk_08_01",
+      "cx": 8,
+      "cz": 1,
+      "biome": "mountain"
+    },
+    {
+      "id": "chunk_09_01",
+      "cx": 9,
+      "cz": 1,
+      "biome": "mountain"
+    },
+    {
+      "id": "chunk_10_01",
+      "cx": 10,
+      "cz": 1,
+      "biome": "desert"
+    },
+    {
+      "id": "chunk_11_01",
+      "cx": 11,
+      "cz": 1,
+      "biome": "desert"
+    },
+    {
+      "id": "chunk_12_01",
+      "cx": 12,
+      "cz": 1,
+      "biome": "desert"
+    },
+    {
+      "id": "chunk_13_01",
+      "cx": 13,
+      "cz": 1,
+      "biome": "desert"
+    },
+    {
+      "id": "chunk_14_01",
+      "cx": 14,
+      "cz": 1,
+      "biome": "desert"
+    },
+    {
+      "id": "chunk_15_01",
+      "cx": 15,
+      "cz": 1,
+      "biome": "desert"
+    },
+    {
+      "id": "chunk_00_02",
+      "cx": 0,
+      "cz": 2,
+      "biome": "mountain"
+    },
+    {
+      "id": "chunk_01_02",
+      "cx": 1,
+      "cz": 2,
+      "biome": "mountain"
+    },
+    {
+      "id": "chunk_02_02",
+      "cx": 2,
+      "cz": 2,
+      "biome": "mountain"
+    },
+    {
+      "id": "chunk_03_02",
+      "cx": 3,
+      "cz": 2,
+      "biome": "mountain"
+    },
+    {
+      "id": "chunk_04_02",
+      "cx": 4,
+      "cz": 2,
+      "biome": "mountain"
+    },
+    {
+      "id": "chunk_05_02",
+      "cx": 5,
+      "cz": 2,
+      "biome": "mountain"
+    },
+    {
+      "id": "chunk_06_02",
+      "cx": 6,
+      "cz": 2,
+      "biome": "mountain"
+    },
+    {
+      "id": "chunk_07_02",
+      "cx": 7,
+      "cz": 2,
+      "biome": "mountain"
+    },
+    {
+      "id": "chunk_08_02",
+      "cx": 8,
+      "cz": 2,
+      "biome": "mountain"
+    },
+    {
+      "id": "chunk_09_02",
+      "cx": 9,
+      "cz": 2,
+      "biome": "mountain"
+    },
+    {
+      "id": "chunk_10_02",
+      "cx": 10,
+      "cz": 2,
+      "biome": "desert"
+    },
+    {
+      "id": "chunk_11_02",
+      "cx": 11,
+      "cz": 2,
+      "biome": "desert"
+    },
+    {
+      "id": "chunk_12_02",
+      "cx": 12,
+      "cz": 2,
+      "biome": "desert"
+    },
+    {
+      "id": "chunk_13_02",
+      "cx": 13,
+      "cz": 2,
+      "biome": "desert"
+    },
+    {
+      "id": "chunk_14_02",
+      "cx": 14,
+      "cz": 2,
+      "biome": "desert"
+    },
+    {
+      "id": "chunk_15_02",
+      "cx": 15,
+      "cz": 2,
+      "biome": "desert"
+    },
+    {
+      "id": "chunk_00_03",
+      "cx": 0,
+      "cz": 3,
+      "biome": "mountain"
+    },
+    {
+      "id": "chunk_01_03",
+      "cx": 1,
+      "cz": 3,
+      "biome": "luxury_hills"
+    },
+    {
+      "id": "chunk_02_03",
+      "cx": 2,
+      "cz": 3,
+      "biome": "luxury_hills"
+    },
+    {
+      "id": "chunk_03_03",
+      "cx": 3,
+      "cz": 3,
+      "biome": "luxury_hills"
+    },
+    {
+      "id": "chunk_04_03",
+      "cx": 4,
+      "cz": 3,
+      "biome": "luxury_hills"
+    },
+    {
+      "id": "chunk_05_03",
+      "cx": 5,
+      "cz": 3,
+      "biome": "luxury_hills"
+    },
+    {
+      "id": "chunk_06_03",
+      "cx": 6,
+      "cz": 3,
+      "biome": "luxury_hills"
+    },
+    {
+      "id": "chunk_07_03",
+      "cx": 7,
+      "cz": 3,
+      "biome": "mountain"
+    },
+    {
+      "id": "chunk_08_03",
+      "cx": 8,
+      "cz": 3,
+      "biome": "mountain"
+    },
+    {
+      "id": "chunk_09_03",
+      "cx": 9,
+      "cz": 3,
+      "biome": "mountain"
+    },
+    {
+      "id": "chunk_10_03",
+      "cx": 10,
+      "cz": 3,
+      "biome": "desert"
+    },
+    {
+      "id": "chunk_11_03",
+      "cx": 11,
+      "cz": 3,
+      "biome": "desert"
+    },
+    {
+      "id": "chunk_12_03",
+      "cx": 12,
+      "cz": 3,
+      "biome": "desert"
+    },
+    {
+      "id": "chunk_13_03",
+      "cx": 13,
+      "cz": 3,
+      "biome": "desert"
+    },
+    {
+      "id": "chunk_14_03",
+      "cx": 14,
+      "cz": 3,
+      "biome": "desert"
+    },
+    {
+      "id": "chunk_15_03",
+      "cx": 15,
+      "cz": 3,
+      "biome": "desert"
+    },
+    {
+      "id": "chunk_00_04",
+      "cx": 0,
+      "cz": 4,
+      "biome": "countryside"
+    },
+    {
+      "id": "chunk_01_04",
+      "cx": 1,
+      "cz": 4,
+      "biome": "luxury_hills"
+    },
+    {
+      "id": "chunk_02_04",
+      "cx": 2,
+      "cz": 4,
+      "biome": "luxury_hills"
+    },
+    {
+      "id": "chunk_03_04",
+      "cx": 3,
+      "cz": 4,
+      "biome": "luxury_hills"
+    },
+    {
+      "id": "chunk_04_04",
+      "cx": 4,
+      "cz": 4,
+      "biome": "luxury_hills"
+    },
+    {
+      "id": "chunk_05_04",
+      "cx": 5,
+      "cz": 4,
+      "biome": "luxury_hills"
+    },
+    {
+      "id": "chunk_06_04",
+      "cx": 6,
+      "cz": 4,
+      "biome": "luxury_hills"
+    },
+    {
+      "id": "chunk_07_04",
+      "cx": 7,
+      "cz": 4,
+      "biome": "countryside"
+    },
+    {
+      "id": "chunk_08_04",
+      "cx": 8,
+      "cz": 4,
+      "biome": "lake_river"
+    },
+    {
+      "id": "chunk_09_04",
+      "cx": 9,
+      "cz": 4,
+      "biome": "lake_river"
+    },
+    {
+      "id": "chunk_10_04",
+      "cx": 10,
+      "cz": 4,
+      "biome": "desert"
+    },
+    {
+      "id": "chunk_11_04",
+      "cx": 11,
+      "cz": 4,
+      "biome": "desert"
+    },
+    {
+      "id": "chunk_12_04",
+      "cx": 12,
+      "cz": 4,
+      "biome": "desert"
+    },
+    {
+      "id": "chunk_13_04",
+      "cx": 13,
+      "cz": 4,
+      "biome": "desert"
+    },
+    {
+      "id": "chunk_14_04",
+      "cx": 14,
+      "cz": 4,
+      "biome": "desert"
+    },
+    {
+      "id": "chunk_15_04",
+      "cx": 15,
+      "cz": 4,
+      "biome": "desert"
+    },
+    {
+      "id": "chunk_00_05",
+      "cx": 0,
+      "cz": 5,
+      "biome": "countryside"
+    },
+    {
+      "id": "chunk_01_05",
+      "cx": 1,
+      "cz": 5,
+      "biome": "luxury_hills"
+    },
+    {
+      "id": "chunk_02_05",
+      "cx": 2,
+      "cz": 5,
+      "biome": "luxury_hills"
+    },
+    {
+      "id": "chunk_03_05",
+      "cx": 3,
+      "cz": 5,
+      "biome": "luxury_hills"
+    },
+    {
+      "id": "chunk_04_05",
+      "cx": 4,
+      "cz": 5,
+      "biome": "luxury_hills"
+    },
+    {
+      "id": "chunk_05_05",
+      "cx": 5,
+      "cz": 5,
+      "biome": "luxury_hills"
+    },
+    {
+      "id": "chunk_06_05",
+      "cx": 6,
+      "cz": 5,
+      "biome": "luxury_hills"
+    },
+    {
+      "id": "chunk_07_05",
+      "cx": 7,
+      "cz": 5,
+      "biome": "countryside"
+    },
+    {
+      "id": "chunk_08_05",
+      "cx": 8,
+      "cz": 5,
+      "biome": "lake_river"
+    },
+    {
+      "id": "chunk_09_05",
+      "cx": 9,
+      "cz": 5,
+      "biome": "lake_river"
+    },
+    {
+      "id": "chunk_10_05",
+      "cx": 10,
+      "cz": 5,
+      "biome": "desert"
+    },
+    {
+      "id": "chunk_11_05",
+      "cx": 11,
+      "cz": 5,
+      "biome": "desert"
+    },
+    {
+      "id": "chunk_12_05",
+      "cx": 12,
+      "cz": 5,
+      "biome": "desert"
+    },
+    {
+      "id": "chunk_13_05",
+      "cx": 13,
+      "cz": 5,
+      "biome": "desert"
+    },
+    {
+      "id": "chunk_14_05",
+      "cx": 14,
+      "cz": 5,
+      "biome": "desert"
+    },
+    {
+      "id": "chunk_15_05",
+      "cx": 15,
+      "cz": 5,
+      "biome": "desert"
+    },
+    {
+      "id": "chunk_00_06",
+      "cx": 0,
+      "cz": 6,
+      "biome": "countryside"
+    },
+    {
+      "id": "chunk_01_06",
+      "cx": 1,
+      "cz": 6,
+      "biome": "luxury_hills"
+    },
+    {
+      "id": "chunk_02_06",
+      "cx": 2,
+      "cz": 6,
+      "biome": "luxury_hills"
+    },
+    {
+      "id": "chunk_03_06",
+      "cx": 3,
+      "cz": 6,
+      "biome": "luxury_hills"
+    },
+    {
+      "id": "chunk_04_06",
+      "cx": 4,
+      "cz": 6,
+      "biome": "luxury_hills"
+    },
+    {
+      "id": "chunk_05_06",
+      "cx": 5,
+      "cz": 6,
+      "biome": "luxury_hills"
+    },
+    {
+      "id": "chunk_06_06",
+      "cx": 6,
+      "cz": 6,
+      "biome": "luxury_hills"
+    },
+    {
+      "id": "chunk_07_06",
+      "cx": 7,
+      "cz": 6,
+      "biome": "forest"
+    },
+    {
+      "id": "chunk_08_06",
+      "cx": 8,
+      "cz": 6,
+      "biome": "forest"
+    },
+    {
+      "id": "chunk_09_06",
+      "cx": 9,
+      "cz": 6,
+      "biome": "forest"
+    },
+    {
+      "id": "chunk_10_06",
+      "cx": 10,
+      "cz": 6,
+      "biome": "desert"
+    },
+    {
+      "id": "chunk_11_06",
+      "cx": 11,
+      "cz": 6,
+      "biome": "desert"
+    },
+    {
+      "id": "chunk_12_06",
+      "cx": 12,
+      "cz": 6,
+      "biome": "desert"
+    },
+    {
+      "id": "chunk_13_06",
+      "cx": 13,
+      "cz": 6,
+      "biome": "desert"
+    },
+    {
+      "id": "chunk_14_06",
+      "cx": 14,
+      "cz": 6,
+      "biome": "desert"
+    },
+    {
+      "id": "chunk_15_06",
+      "cx": 15,
+      "cz": 6,
+      "biome": "desert"
+    },
+    {
+      "id": "chunk_00_07",
+      "cx": 0,
+      "cz": 7,
+      "biome": "residential"
+    },
+    {
+      "id": "chunk_01_07",
+      "cx": 1,
+      "cz": 7,
+      "biome": "residential"
+    },
+    {
+      "id": "chunk_02_07",
+      "cx": 2,
+      "cz": 7,
+      "biome": "residential"
+    },
+    {
+      "id": "chunk_03_07",
+      "cx": 3,
+      "cz": 7,
+      "biome": "residential"
+    },
+    {
+      "id": "chunk_04_07",
+      "cx": 4,
+      "cz": 7,
+      "biome": "residential"
+    },
+    {
+      "id": "chunk_05_07",
+      "cx": 5,
+      "cz": 7,
+      "biome": "residential"
+    },
+    {
+      "id": "chunk_06_07",
+      "cx": 6,
+      "cz": 7,
+      "biome": "downtown"
+    },
+    {
+      "id": "chunk_07_07",
+      "cx": 7,
+      "cz": 7,
+      "biome": "skyscraper"
+    },
+    {
+      "id": "chunk_08_07",
+      "cx": 8,
+      "cz": 7,
+      "biome": "skyscraper"
+    },
+    {
+      "id": "chunk_09_07",
+      "cx": 9,
+      "cz": 7,
+      "biome": "downtown"
+    },
+    {
+      "id": "chunk_10_07",
+      "cx": 10,
+      "cz": 7,
+      "biome": "forest"
+    },
+    {
+      "id": "chunk_11_07",
+      "cx": 11,
+      "cz": 7,
+      "biome": "countryside"
+    },
+    {
+      "id": "chunk_12_07",
+      "cx": 12,
+      "cz": 7,
+      "biome": "countryside"
+    },
+    {
+      "id": "chunk_13_07",
+      "cx": 13,
+      "cz": 7,
+      "biome": "countryside"
+    },
+    {
+      "id": "chunk_14_07",
+      "cx": 14,
+      "cz": 7,
+      "biome": "countryside"
+    },
+    {
+      "id": "chunk_15_07",
+      "cx": 15,
+      "cz": 7,
+      "biome": "countryside"
+    },
+    {
+      "id": "chunk_00_08",
+      "cx": 0,
+      "cz": 8,
+      "biome": "countryside"
+    },
+    {
+      "id": "chunk_01_08",
+      "cx": 1,
+      "cz": 8,
+      "biome": "airport"
+    },
+    {
+      "id": "chunk_02_08",
+      "cx": 2,
+      "cz": 8,
+      "biome": "airport"
+    },
+    {
+      "id": "chunk_03_08",
+      "cx": 3,
+      "cz": 8,
+      "biome": "airport"
+    },
+    {
+      "id": "chunk_04_08",
+      "cx": 4,
+      "cz": 8,
+      "biome": "airport"
+    },
+    {
+      "id": "chunk_05_08",
+      "cx": 5,
+      "cz": 8,
+      "biome": "airport"
+    },
+    {
+      "id": "chunk_06_08",
+      "cx": 6,
+      "cz": 8,
+      "biome": "downtown"
+    },
+    {
+      "id": "chunk_07_08",
+      "cx": 7,
+      "cz": 8,
+      "biome": "skyscraper"
+    },
+    {
+      "id": "chunk_08_08",
+      "cx": 8,
+      "cz": 8,
+      "biome": "skyscraper"
+    },
+    {
+      "id": "chunk_09_08",
+      "cx": 9,
+      "cz": 8,
+      "biome": "downtown"
+    },
+    {
+      "id": "chunk_10_08",
+      "cx": 10,
+      "cz": 8,
+      "biome": "industrial"
+    },
+    {
+      "id": "chunk_11_08",
+      "cx": 11,
+      "cz": 8,
+      "biome": "industrial"
+    },
+    {
+      "id": "chunk_12_08",
+      "cx": 12,
+      "cz": 8,
+      "biome": "industrial"
+    },
+    {
+      "id": "chunk_13_08",
+      "cx": 13,
+      "cz": 8,
+      "biome": "industrial"
+    },
+    {
+      "id": "chunk_14_08",
+      "cx": 14,
+      "cz": 8,
+      "biome": "industrial"
+    },
+    {
+      "id": "chunk_15_08",
+      "cx": 15,
+      "cz": 8,
+      "biome": "countryside"
+    },
+    {
+      "id": "chunk_00_09",
+      "cx": 0,
+      "cz": 9,
+      "biome": "countryside"
+    },
+    {
+      "id": "chunk_01_09",
+      "cx": 1,
+      "cz": 9,
+      "biome": "airport"
+    },
+    {
+      "id": "chunk_02_09",
+      "cx": 2,
+      "cz": 9,
+      "biome": "airport"
+    },
+    {
+      "id": "chunk_03_09",
+      "cx": 3,
+      "cz": 9,
+      "biome": "airport"
+    },
+    {
+      "id": "chunk_04_09",
+      "cx": 4,
+      "cz": 9,
+      "biome": "airport"
+    },
+    {
+      "id": "chunk_05_09",
+      "cx": 5,
+      "cz": 9,
+      "biome": "airport"
+    },
+    {
+      "id": "chunk_06_09",
+      "cx": 6,
+      "cz": 9,
+      "biome": "downtown"
+    },
+    {
+      "id": "chunk_07_09",
+      "cx": 7,
+      "cz": 9,
+      "biome": "downtown"
+    },
+    {
+      "id": "chunk_08_09",
+      "cx": 8,
+      "cz": 9,
+      "biome": "downtown"
+    },
+    {
+      "id": "chunk_09_09",
+      "cx": 9,
+      "cz": 9,
+      "biome": "downtown"
+    },
+    {
+      "id": "chunk_10_09",
+      "cx": 10,
+      "cz": 9,
+      "biome": "industrial"
+    },
+    {
+      "id": "chunk_11_09",
+      "cx": 11,
+      "cz": 9,
+      "biome": "industrial"
+    },
+    {
+      "id": "chunk_12_09",
+      "cx": 12,
+      "cz": 9,
+      "biome": "industrial"
+    },
+    {
+      "id": "chunk_13_09",
+      "cx": 13,
+      "cz": 9,
+      "biome": "industrial"
+    },
+    {
+      "id": "chunk_14_09",
+      "cx": 14,
+      "cz": 9,
+      "biome": "industrial"
+    },
+    {
+      "id": "chunk_15_09",
+      "cx": 15,
+      "cz": 9,
+      "biome": "countryside"
+    },
+    {
+      "id": "chunk_00_10",
+      "cx": 0,
+      "cz": 10,
+      "biome": "countryside"
+    },
+    {
+      "id": "chunk_01_10",
+      "cx": 1,
+      "cz": 10,
+      "biome": "countryside"
+    },
+    {
+      "id": "chunk_02_10",
+      "cx": 2,
+      "cz": 10,
+      "biome": "harbour"
+    },
+    {
+      "id": "chunk_03_10",
+      "cx": 3,
+      "cz": 10,
+      "biome": "harbour"
+    },
+    {
+      "id": "chunk_04_10",
+      "cx": 4,
+      "cz": 10,
+      "biome": "harbour"
+    },
+    {
+      "id": "chunk_05_10",
+      "cx": 5,
+      "cz": 10,
+      "biome": "harbour"
+    },
+    {
+      "id": "chunk_06_10",
+      "cx": 6,
+      "cz": 10,
+      "biome": "shopping"
+    },
+    {
+      "id": "chunk_07_10",
+      "cx": 7,
+      "cz": 10,
+      "biome": "shopping"
+    },
+    {
+      "id": "chunk_08_10",
+      "cx": 8,
+      "cz": 10,
+      "biome": "shopping"
+    },
+    {
+      "id": "chunk_09_10",
+      "cx": 9,
+      "cz": 10,
+      "biome": "shopping"
+    },
+    {
+      "id": "chunk_10_10",
+      "cx": 10,
+      "cz": 10,
+      "biome": "industrial"
+    },
+    {
+      "id": "chunk_11_10",
+      "cx": 11,
+      "cz": 10,
+      "biome": "industrial"
+    },
+    {
+      "id": "chunk_12_10",
+      "cx": 12,
+      "cz": 10,
+      "biome": "industrial"
+    },
+    {
+      "id": "chunk_13_10",
+      "cx": 13,
+      "cz": 10,
+      "biome": "industrial"
+    },
+    {
+      "id": "chunk_14_10",
+      "cx": 14,
+      "cz": 10,
+      "biome": "industrial"
+    },
+    {
+      "id": "chunk_15_10",
+      "cx": 15,
+      "cz": 10,
+      "biome": "countryside"
+    },
+    {
+      "id": "chunk_00_11",
+      "cx": 0,
+      "cz": 11,
+      "biome": "countryside"
+    },
+    {
+      "id": "chunk_01_11",
+      "cx": 1,
+      "cz": 11,
+      "biome": "countryside"
+    },
+    {
+      "id": "chunk_02_11",
+      "cx": 2,
+      "cz": 11,
+      "biome": "harbour"
+    },
+    {
+      "id": "chunk_03_11",
+      "cx": 3,
+      "cz": 11,
+      "biome": "harbour"
+    },
+    {
+      "id": "chunk_04_11",
+      "cx": 4,
+      "cz": 11,
+      "biome": "harbour"
+    },
+    {
+      "id": "chunk_05_11",
+      "cx": 5,
+      "cz": 11,
+      "biome": "harbour"
+    },
+    {
+      "id": "chunk_06_11",
+      "cx": 6,
+      "cz": 11,
+      "biome": "shopping"
+    },
+    {
+      "id": "chunk_07_11",
+      "cx": 7,
+      "cz": 11,
+      "biome": "shopping"
+    },
+    {
+      "id": "chunk_08_11",
+      "cx": 8,
+      "cz": 11,
+      "biome": "shopping"
+    },
+    {
+      "id": "chunk_09_11",
+      "cx": 9,
+      "cz": 11,
+      "biome": "shopping"
+    },
+    {
+      "id": "chunk_10_11",
+      "cx": 10,
+      "cz": 11,
+      "biome": "industrial"
+    },
+    {
+      "id": "chunk_11_11",
+      "cx": 11,
+      "cz": 11,
+      "biome": "industrial"
+    },
+    {
+      "id": "chunk_12_11",
+      "cx": 12,
+      "cz": 11,
+      "biome": "industrial"
+    },
+    {
+      "id": "chunk_13_11",
+      "cx": 13,
+      "cz": 11,
+      "biome": "industrial"
+    },
+    {
+      "id": "chunk_14_11",
+      "cx": 14,
+      "cz": 11,
+      "biome": "industrial"
+    },
+    {
+      "id": "chunk_15_11",
+      "cx": 15,
+      "cz": 11,
+      "biome": "countryside"
+    },
+    {
+      "id": "chunk_00_12",
+      "cx": 0,
+      "cz": 12,
+      "biome": "beach"
+    },
+    {
+      "id": "chunk_01_12",
+      "cx": 1,
+      "cz": 12,
+      "biome": "beach"
+    },
+    {
+      "id": "chunk_02_12",
+      "cx": 2,
+      "cz": 12,
+      "biome": "harbour"
+    },
+    {
+      "id": "chunk_03_12",
+      "cx": 3,
+      "cz": 12,
+      "biome": "harbour"
+    },
+    {
+      "id": "chunk_04_12",
+      "cx": 4,
+      "cz": 12,
+      "biome": "harbour"
+    },
+    {
+      "id": "chunk_05_12",
+      "cx": 5,
+      "cz": 12,
+      "biome": "harbour"
+    },
+    {
+      "id": "chunk_06_12",
+      "cx": 6,
+      "cz": 12,
+      "biome": "beach"
+    },
+    {
+      "id": "chunk_07_12",
+      "cx": 7,
+      "cz": 12,
+      "biome": "beach"
+    },
+    {
+      "id": "chunk_08_12",
+      "cx": 8,
+      "cz": 12,
+      "biome": "beach"
+    },
+    {
+      "id": "chunk_09_12",
+      "cx": 9,
+      "cz": 12,
+      "biome": "beach"
+    },
+    {
+      "id": "chunk_10_12",
+      "cx": 10,
+      "cz": 12,
+      "biome": "beach"
+    },
+    {
+      "id": "chunk_11_12",
+      "cx": 11,
+      "cz": 12,
+      "biome": "beach"
+    },
+    {
+      "id": "chunk_12_12",
+      "cx": 12,
+      "cz": 12,
+      "biome": "beach"
+    },
+    {
+      "id": "chunk_13_12",
+      "cx": 13,
+      "cz": 12,
+      "biome": "beach"
+    },
+    {
+      "id": "chunk_14_12",
+      "cx": 14,
+      "cz": 12,
+      "biome": "beach"
+    },
+    {
+      "id": "chunk_15_12",
+      "cx": 15,
+      "cz": 12,
+      "biome": "beach"
+    },
+    {
+      "id": "chunk_00_13",
+      "cx": 0,
+      "cz": 13,
+      "biome": "ocean"
+    },
+    {
+      "id": "chunk_01_13",
+      "cx": 1,
+      "cz": 13,
+      "biome": "ocean"
+    },
+    {
+      "id": "chunk_02_13",
+      "cx": 2,
+      "cz": 13,
+      "biome": "ocean"
+    },
+    {
+      "id": "chunk_03_13",
+      "cx": 3,
+      "cz": 13,
+      "biome": "ocean"
+    },
+    {
+      "id": "chunk_04_13",
+      "cx": 4,
+      "cz": 13,
+      "biome": "ocean"
+    },
+    {
+      "id": "chunk_05_13",
+      "cx": 5,
+      "cz": 13,
+      "biome": "ocean"
+    },
+    {
+      "id": "chunk_06_13",
+      "cx": 6,
+      "cz": 13,
+      "biome": "ocean"
+    },
+    {
+      "id": "chunk_07_13",
+      "cx": 7,
+      "cz": 13,
+      "biome": "ocean"
+    },
+    {
+      "id": "chunk_08_13",
+      "cx": 8,
+      "cz": 13,
+      "biome": "ocean"
+    },
+    {
+      "id": "chunk_09_13",
+      "cx": 9,
+      "cz": 13,
+      "biome": "ocean"
+    },
+    {
+      "id": "chunk_10_13",
+      "cx": 10,
+      "cz": 13,
+      "biome": "ocean"
+    },
+    {
+      "id": "chunk_11_13",
+      "cx": 11,
+      "cz": 13,
+      "biome": "ocean"
+    },
+    {
+      "id": "chunk_12_13",
+      "cx": 12,
+      "cz": 13,
+      "biome": "ocean"
+    },
+    {
+      "id": "chunk_13_13",
+      "cx": 13,
+      "cz": 13,
+      "biome": "ocean"
+    },
+    {
+      "id": "chunk_14_13",
+      "cx": 14,
+      "cz": 13,
+      "biome": "ocean"
+    },
+    {
+      "id": "chunk_15_13",
+      "cx": 15,
+      "cz": 13,
+      "biome": "ocean"
+    },
+    {
+      "id": "chunk_00_14",
+      "cx": 0,
+      "cz": 14,
+      "biome": "ocean"
+    },
+    {
+      "id": "chunk_01_14",
+      "cx": 1,
+      "cz": 14,
+      "biome": "ocean"
+    },
+    {
+      "id": "chunk_02_14",
+      "cx": 2,
+      "cz": 14,
+      "biome": "ocean"
+    },
+    {
+      "id": "chunk_03_14",
+      "cx": 3,
+      "cz": 14,
+      "biome": "ocean"
+    },
+    {
+      "id": "chunk_04_14",
+      "cx": 4,
+      "cz": 14,
+      "biome": "ocean"
+    },
+    {
+      "id": "chunk_05_14",
+      "cx": 5,
+      "cz": 14,
+      "biome": "ocean"
+    },
+    {
+      "id": "chunk_06_14",
+      "cx": 6,
+      "cz": 14,
+      "biome": "ocean"
+    },
+    {
+      "id": "chunk_07_14",
+      "cx": 7,
+      "cz": 14,
+      "biome": "ocean"
+    },
+    {
+      "id": "chunk_08_14",
+      "cx": 8,
+      "cz": 14,
+      "biome": "ocean"
+    },
+    {
+      "id": "chunk_09_14",
+      "cx": 9,
+      "cz": 14,
+      "biome": "ocean"
+    },
+    {
+      "id": "chunk_10_14",
+      "cx": 10,
+      "cz": 14,
+      "biome": "ocean"
+    },
+    {
+      "id": "chunk_11_14",
+      "cx": 11,
+      "cz": 14,
+      "biome": "ocean"
+    },
+    {
+      "id": "chunk_12_14",
+      "cx": 12,
+      "cz": 14,
+      "biome": "ocean"
+    },
+    {
+      "id": "chunk_13_14",
+      "cx": 13,
+      "cz": 14,
+      "biome": "ocean"
+    },
+    {
+      "id": "chunk_14_14",
+      "cx": 14,
+      "cz": 14,
+      "biome": "ocean"
+    },
+    {
+      "id": "chunk_15_14",
+      "cx": 15,
+      "cz": 14,
+      "biome": "ocean"
+    },
+    {
+      "id": "chunk_00_15",
+      "cx": 0,
+      "cz": 15,
+      "biome": "ocean"
+    },
+    {
+      "id": "chunk_01_15",
+      "cx": 1,
+      "cz": 15,
+      "biome": "ocean"
+    },
+    {
+      "id": "chunk_02_15",
+      "cx": 2,
+      "cz": 15,
+      "biome": "ocean"
+    },
+    {
+      "id": "chunk_03_15",
+      "cx": 3,
+      "cz": 15,
+      "biome": "ocean"
+    },
+    {
+      "id": "chunk_04_15",
+      "cx": 4,
+      "cz": 15,
+      "biome": "ocean"
+    },
+    {
+      "id": "chunk_05_15",
+      "cx": 5,
+      "cz": 15,
+      "biome": "ocean"
+    },
+    {
+      "id": "chunk_06_15",
+      "cx": 6,
+      "cz": 15,
+      "biome": "ocean"
+    },
+    {
+      "id": "chunk_07_15",
+      "cx": 7,
+      "cz": 15,
+      "biome": "ocean"
+    },
+    {
+      "id": "chunk_08_15",
+      "cx": 8,
+      "cz": 15,
+      "biome": "ocean"
+    },
+    {
+      "id": "chunk_09_15",
+      "cx": 9,
+      "cz": 15,
+      "biome": "ocean"
+    },
+    {
+      "id": "chunk_10_15",
+      "cx": 10,
+      "cz": 15,
+      "biome": "ocean"
+    },
+    {
+      "id": "chunk_11_15",
+      "cx": 11,
+      "cz": 15,
+      "biome": "ocean"
+    },
+    {
+      "id": "chunk_12_15",
+      "cx": 12,
+      "cz": 15,
+      "biome": "ocean"
+    },
+    {
+      "id": "chunk_13_15",
+      "cx": 13,
+      "cz": 15,
+      "biome": "ocean"
+    },
+    {
+      "id": "chunk_14_15",
+      "cx": 14,
+      "cz": 15,
+      "biome": "ocean"
+    },
+    {
+      "id": "chunk_15_15",
+      "cx": 15,
+      "cz": 15,
+      "biome": "ocean"
+    }
+  ]
+}

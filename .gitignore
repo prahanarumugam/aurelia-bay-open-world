@@ -1,0 +1,29 @@
+# Godot 4 generated cache & user files
+.godot/
+*.tmp
+*.log
+*.translation
+
+# Python / local env / archives / backups / WIP
+.venv/
+__pycache__/
+*.pyc
+backups/
+OpenWorldProject/
+*.blend1
+*.zip
+*.7z
+assets/gta_clip_wip/
+world/gta5_wip/
+
+# Heavy binary assets (> 25 MB) excluded to keep repo fast & lightweight
+assets/imported_ktm_world/models/basantapur_core.glb
+assets/imported_ktm_world/models/nexperience/tundikhel.glb
+assets/imported_ktm_world/models/nexperience/ratna.glb
+assets/imported_ktm_world/models/nexperience/rani.glb
+assets/imported_open_assets/vehicles/mclaren_mcl35m/scene.bin
+
+# Local OS files
+.DS_Store
+Thumbs.db
+desktop.ini

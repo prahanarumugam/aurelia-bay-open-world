@@ -1,0 +1,12 @@
+{
+  "$schema": "https://ara3dgen.com/schemas/character.v1.json",
+  "kind": "ara-character",
+  "version": 1,
+  "preset": "The Road Worker",
+  "params": {
+    "name": "Bay Worker",
+    "hat": "none",
+    "accessories": [],
+    "carry": "none"
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "id": "chunk_07_11",
+  "cx": 7,
+  "cz": 11,
+  "world_min": [
+    -1000.0,
+    3000.0
+  ],
+  "world_max": [
+    0.0,
+    4000.0
+  ],
+  "world_center": [
+    -500.0,
+    3500.0
+  ],
+  "biome": "shopping",
+  "min_height": 5.18,
+  "max_height": 23.6,
+  "neighbors": {
+    "west": "chunk_06_11",
+    "east": "chunk_08_11",
+    "north": "chunk_07_10",
+    "south": "chunk_07_12"
+  },
+  "roads": [
+    {
+      "type": "highway_ns",
+      "world_x": 0,
+      "width": 28.0
+    },
+    {
+      "type": "highway_ew",
+      "world_z": 3400,
+      "width": 28.0
+    }
+  ],
+  "lod_config": {
+    "lod0_subdiv": 64,
+    "lod1_subdiv": 32,
+    "lod0_distance": 1600.0,
+    "lod1_distance": 3200.0
+  },
+  "asset_refs": {
+    "skyscraper": null,
+    "commercial": "res://assets/buildings/building_commercial.glb",
+    "apartment": null,
+    "tree": null,
+    "palm": "res://assets/environment/palm_tree.glb"
+  }
+}

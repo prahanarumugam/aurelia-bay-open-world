@@ -1,0 +1,16 @@
+[gd_scene format=3 uid="uid://ix13p0duoq4t"]
+
+[ext_resource type="PackedScene" uid="uid://bs6qye0tyhqx0" path="res://assets/gta_relief_wip/gta5_relief_wip.glb" id="1_irddd"]
+[ext_resource type="PackedScene" path="res://scenes/player/player.tscn" id="2_o2o6t"]
+
+[node name="ReliefTest" type="Node3D" unique_id=1289435739]
+
+[node name="gta5_relief_wip" parent="." unique_id=1778100918 instance=ExtResource("1_irddd")]
+
+[node name="Player" parent="." unique_id=2015090777 instance=ExtResource("2_o2o6t")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 800, 0)
+
+[node name="DirectionalLight3D" type="DirectionalLight3D" parent="." unique_id=1946829574]
+transform = Transform3D(1, 0, 0, 0, 0.70710677, 0.70710677, 0, -0.70710677, 0.70710677, 0, 0, 0)
+
+[editable path="gta5_relief_wip"]
